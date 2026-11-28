@@ -4,7 +4,11 @@
 
 **Recognition:** Selected among the **Top 7 teams** in iNTELLIMOBILITY; shortlisted for the Grand Finale. [LinkedIn post](https://lnkd.in/p/dMtA56eA) · [Instagram post](https://www.instagram.com/p/DAv6JZqzuXt/?img_index=2&jplx=djZhb255eDZ6Yzdq)
 
-**Technologies outlined in the proposal:** Computer vision · sensor fusion · DeepLabV3+ · Faster R-CNN · monocular and stereo cameras · radar · LiDAR · ultrasonic sensors · GPS · V2V/V2X.
+**Proposed technology stack**
+
+![Computer vision — proposed](https://img.shields.io/badge/Computer%20Vision-Proposed-2563EB?style=flat-square) ![Sensor fusion — proposed](https://img.shields.io/badge/Sensor%20Fusion-Proposed-0F766E?style=flat-square) ![DeepLabV3+ — proposed](https://img.shields.io/badge/DeepLabV3%2B-Proposed-6D28D9?style=flat-square) ![Faster R-CNN — proposed](https://img.shields.io/badge/Faster%20R--CNN-Proposed-7C3AED?style=flat-square) ![Cameras — proposed](https://img.shields.io/badge/Monocular%20%2F%20Stereo%20Cameras-Proposed-0369A1?style=flat-square) ![Radar and LiDAR — proposed](https://img.shields.io/badge/Radar%20%2B%20LiDAR-Proposed-0E7490?style=flat-square) ![Ultrasonic sensing — proposed](https://img.shields.io/badge/Ultrasonic%20Sensing-Proposed-15803D?style=flat-square) ![GPS and V2X — proposed](https://img.shields.io/badge/GPS%20%2B%20V2V%2FV2X-Proposed-B45309?style=flat-square)
+
+Computer vision · sensor fusion · DeepLabV3+ · Faster R-CNN · monocular and stereo cameras · radar · LiDAR · ultrasonic sensors · GPS · V2V/V2X.
 
 Developed by Team VORTEX for the iNTELLIMOBILITY challenge, this project explores how a vehicle could detect lane boundaries, combine road-scene information with supporting sensor inputs, and provide timely guidance to the driver. The supplied project material is a design presentation and event documentation; it does not include an implemented software system or measured vehicle-test results.
 
