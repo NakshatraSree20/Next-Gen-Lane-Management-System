@@ -42,8 +42,8 @@ The proposal recognizes that lane visibility can degrade with weather, faded mar
 
 ## Project materials
 
-- [Project presentation](presentation/Next-Gen-Lane-Management-System-Concept.pptx) — original Team VORTEX presentation.
-- [Participation certificate](recognition/iNTELLIMOBILITY-Participation-Certificate.pdf) — iNTELLIMOBILITY event certificate.
+- [Project presentation](Next-Gen-Lane-Management-System-Concept.pptx) — original Team VORTEX presentation.
+- [Participation certificate](iNTELLIMOBILITY-Participation-Certificate.pdf) — iNTELLIMOBILITY event certificate.
 
 Private email correspondence, invitation screenshots, and images containing other teams' personal details are not included in this public repository.
 
