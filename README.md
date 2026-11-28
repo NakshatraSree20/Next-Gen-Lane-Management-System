@@ -2,6 +2,10 @@
 
 **A team concept for camera- and sensor-assisted lane awareness and driver support.**
 
+**Recognition:** Selected among the **Top 7 teams** in iNTELLIMOBILITY; shortlisted for the Grand Finale. [LinkedIn post](https://lnkd.in/p/dMtA56eA) · [Instagram post](https://www.instagram.com/p/DAv6JZqzuXt/?img_index=2&jplx=djZhb255eDZ6Yzdq)
+
+**Technologies outlined in the proposal:** Computer vision · sensor fusion · DeepLabV3+ · Faster R-CNN · monocular and stereo cameras · radar · LiDAR · ultrasonic sensors · GPS · V2V/V2X.
+
 Developed by Team VORTEX for the iNTELLIMOBILITY challenge, this project explores how a vehicle could detect lane boundaries, combine road-scene information with supporting sensor inputs, and provide timely guidance to the driver. The supplied project material is a design presentation and event documentation; it does not include an implemented software system or measured vehicle-test results.
 
 ## Project at a glance
@@ -9,7 +13,7 @@ Developed by Team VORTEX for the iNTELLIMOBILITY challenge, this project explore
 - **Project area:** Advanced driver assistance and active road safety
 - **Team:** VORTEX — Venkatesan V, Nakshatra Sree S, Tanushree J, and Dharun Raj H
 - **Challenge:** iNTELLIMOBILITY, “Driving Safe Mobility”
-- **Recognition:** The project idea was shortlisted for the Grand Finale. The supplied certificate records participation in the event.
+- **Recognition:** Top 7 team in iNTELLIMOBILITY and shortlisted for the Grand Finale. The supplied certificate records event participation.
 
 ## The problem
 
